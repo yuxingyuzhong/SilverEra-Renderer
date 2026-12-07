@@ -1,9 +1,9 @@
-    [ER-count] MISS     [ER-lock] MISS     [ER-out] MISS     [ER-pre] MISS     [ER-5b] MISS     [ER-5a] hit # SilverEra Renderer · 白银引擎渲染层
+    [ER-count] MISS     [ER-lock] MISS     [ER-out] MISS     [ER-pre] MISS     [ER-5b] MISS     [ER-5a] hit # SilverEra Renderer · Vulkan 渲染器（个人实现）
 
 > 个人仓库：`yuxingyuzhong/SilverEra-Renderer`　默认分支：`main`
-> 组织镜像：`Silver-Era/Silver-Engine` 的渲染层分支
+> 个人仓库，独立维护。
 
-白银引擎的渲染核心：基于 **Vulkan** 的通用 3D 渲染器，覆盖多物体写实、人物二次元与强光照表现，支持逐物体 / 逐材质风格配置，写实与二次元可在同一帧混用。公共主头不暴露 Vulkan / VMA；SDL3 已下沉 EngineSystem，本层只链接 `EngineSDL3.lib`。
+基于 **Vulkan** 的通用 3D 渲染器（个人实现）：覆盖多物体写实、人物二次元与强光照表现，支持逐物体 / 逐材质风格配置，写实与二次元可在同一帧混用。公共主头不暴露 Vulkan / VMA；SDL3 已下沉 EngineSystem，本层只链接 `EngineSDL3.lib`。
 
 ---
 
